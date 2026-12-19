@@ -11,16 +11,6 @@
 
 ---
 
-## 🎭 The 3 Key Memes for Pitch Slides
-
-| Meme | Situation | SubTrap Takeaway |
-|---|---|---|
-| **Shut Up and Take My Money (Unwillingly)** | Giving your credit card just to sign 1 lease PDF or crop 1 image. | You wanted to borrow a wrench, not marry the hardware store. |
-| **Woman Yelling at Cat** | Screaming at SaaS billing for not warning you vs Smudge the cat pointing to the spam folder. | SaaS relies on the $37B "breakage economy". Never trust the vendor to remind you. |
-| **Leonardo DiCaprio Toasting (The Great Gatsby)** | Raising a champagne glass at 11:58 PM on Day 6 after cancelling without paying a single dime. | The pure ecstasy of a \$0.00 bill. Automated by SubTrap every single time. |
-
----
-
 ## ⚡ Features
 
 ### 1. 🛡️ Heuristic Free-Trial Amnesia Parser
