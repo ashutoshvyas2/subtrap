@@ -36,10 +36,3 @@
     background: rgba(71, 85, 105, 1);
   }
 }
-
-/* Chrome Extension popup fixed width sizing helper */
-.extension-container {
-  min-width: 480px;
-  max-width: 680px;
-  min-height: 560px;
-}

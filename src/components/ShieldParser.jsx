@@ -42,22 +42,6 @@ export default function ShieldParser({ onAddTrial, onOpenCalendarModal, prefillS
     }
   }, [inputText, bufferHours]);
 
-  // Check for snippet sent via Chrome context menu
-  useEffect(() => {
-    if (typeof chrome !== 'undefined' && chrome.runtime?.sendMessage) {
-      try {
-        chrome.runtime.sendMessage({ action: 'GET_PENDING_SNIPPET' }, (res) => {
-          if (chrome.runtime.lastError) return;
-          if (res?.pendingTrialSnippet) {
-            setInputText(res.pendingTrialSnippet);
-          }
-        });
-      } catch (e) {
-        // Not in extension context
-      }
-    }
-  }, []);
-
   const handleSelectPreset = (preset) => {
     setInputText(preset.rawText);
   };

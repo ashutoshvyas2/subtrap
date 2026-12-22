@@ -199,7 +199,7 @@ Manage at: ${service.directCancelUrl}`;
       {/* Footer */}
       <footer className="border-t border-slate-900 bg-dark-950/80 px-4 py-4 text-center text-xs text-slate-500 space-y-1">
         <p>
-          SubTrap — Built with React & Chrome Extension MV3.
+          SubTrap — Built with React, Vite & Tailwind CSS.
         </p>
         <p className="text-[11px] text-slate-600">
           Zero logins. Zero trackers. 100% Client-Side. Never pay for an app you deleted 6 months ago.
